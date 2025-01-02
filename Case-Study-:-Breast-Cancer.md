@@ -9,9 +9,13 @@ In this section, we will detail the operations to apply with <code>boonify.py</c
 Following and testing this scenario will contribute to a deeper understanding of the potentiality of BooN for regulatory network analysis and its philosophy.
 <h4> Start the analysis </h4>
 <ul>
-<li> first open <code>breast-cancer.boon</code> file. The model depicts a regulatory network in normal cell conditions.</li>
-![open-file](https://github.com/user-attachments/assets/7dd6e742-3088-4f4f-aeb6-1fe4d1c94a94)
-![](https://github.com/user-attachments/assets/7dd6e742-3088-4f4f-aeb6-1fe4d1c94a94)
+<li> first open <code>breast-cancer.boon</code> file. The model depicts a regulatory network in normal cell conditions.
+![open-file](https://github.com/user-attachments/assets/aba4a7ff-45ac-43bf-a473-1df0ba2687bc)
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/aba4a7ff-45ac-43bf-a473-1df0ba2687bc" alt="Open BC Boolean Network" width="500" height="502">
+</p>
+</li>
 
 <li> Compute the stable stables. Two possible stable states are shown which respectively correspond to the apoptosis and the cellular division initiation.
 Recall that each stable state is presumably associated to a characteristic phenotype. </li>
