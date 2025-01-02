@@ -40,6 +40,7 @@ which is indicated by the absence of its respective marking at stable state, nam
 <li> Then, select <b>[Avoid]</b> and <b>[Necessity]</b>. The programmed query is thus: 
 <i>"There is never a stable state where <code>Cyc1=False, Bax=True</code>."</i>
   "</li>
+
 <li> Execute this query. 3469 Models are produced and nine solutions are found. 
 Note that a large number of models may require significant computational time.</li>
 <li> The solutions describe the mutations required to trigger breast cancer. The validity of these predictions 
@@ -56,7 +57,14 @@ Hence, select BRCA1=False (Solution 4) and apply it. Normally, the <b>Controllab
 <li> The therapeutic actions thus must recover the apoptosis.</li>
 <li> Again, fix Cyc1 to False and Bax to True. </li>
 <li> Moreover, open the <b>observer</b> sheet and also check BRCA1 for excluding it to the potential targets since the mutation definitively freezes its state. </li>
-<li> Select <b>[Reach]</b> and <b>[Possibility]</b>. The programmed query is thus: <i>'There exists a stable state having <code>Cyc1=False, Bax=True</code>'</i>.</li>
+<li> Select <b>[Reach]</b> and <b>[Possibility]</b>. The programmed query is thus: <i>'There exists a stable state having <code>Cyc1=False, Bax=True</code>'</i>.
+<!-- HERE THE CONTROL --> 
+
+
+</li>
+
+
+
 <li> Execute this query. Notice that the Possibility is always faster than the necessity. Three solutions are available. Please check their validity in literature.</li>
 <li> Note that among the solutions, the controllability discovers that inhibiting PARP1 is a potential therapeutic target. Actually, PARP1 is the lethal partner of BRCA1 
 enabling targeted cancerous therapy, and the lethal partners are hard to discover. </li>
