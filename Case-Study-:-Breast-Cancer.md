@@ -10,6 +10,7 @@ Following and testing this scenario will contribute to a deeper understanding of
 <h4> Start the analysis </h4>
 <ul>
 <li> first open <code>breast-cancer.boon</code> file. The model depicts a regulatory network in normal cell conditions.</li>
+![open-file](https://github.com/user-attachments/assets/7dd6e742-3088-4f4f-aeb6-1fe4d1c94a94)
 
 <li> Compute the stable stables. Two possible stable states are shown which respectively correspond to the apoptosis and the cellular division initiation.
 Recall that each stable state is presumably associated to a characteristic phenotype. </li>
