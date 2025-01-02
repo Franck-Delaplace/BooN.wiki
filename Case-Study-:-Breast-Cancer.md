@@ -10,8 +10,8 @@ Following and testing this scenario will contribute to a deeper understanding of
 <h4> Start the analysis </h4>
 <ul>
 <li> first open <code>breast-cancer.boon</code> file. The model depicts a regulatory network in normal cell conditions.
-![open-file](https://github.com/user-attachments/assets/aba4a7ff-45ac-43bf-a473-1df0ba2687bc)
 
+<!-- ![open-file](https://github.com/user-attachments/assets/aba4a7ff-45ac-43bf-a473-1df0ba2687bc) -->
 <p align="center">
 <img src="https://github.com/user-attachments/assets/aba4a7ff-45ac-43bf-a473-1df0ba2687bc" alt="Open BC Boolean Network" width="500" height="502">
 </p>
