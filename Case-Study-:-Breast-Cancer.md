@@ -18,7 +18,12 @@ Following and testing this scenario will contribute to a deeper understanding of
 </li>
 
 <li> Compute the stable stables. Two possible stable states are shown which respectively correspond to the apoptosis and the cellular division initiation.
-Recall that each stable state is presumably associated to a characteristic phenotype. </li>
+Recall that each stable state is presumably associated to a characteristic phenotype.
+<!-- ![stable-state](https://github.com/user-attachments/assets/261c5e6f-8ac8-42d3-b28d-3c04aa86b157) -->
+<p align="center">
+<img src="https://github.com/user-attachments/assets/261c5e6f-8ac8-42d3-b28d-3c04aa86b157" alt="Stable states" width="500" height="502">
+</p>
+</li>
 </ul>
 
 <h4> Predicting mutations causing breast cancer</h4>
