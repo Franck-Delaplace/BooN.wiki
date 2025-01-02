@@ -49,10 +49,3 @@ Hence, select BRCA1=False (Solution 4) and apply it. Normally, the <b>Controllab
 <li> Note that among the solutions, the controllability discovers that inhibiting PARP1 is a potential therapeutic target. Actually, PARP1 is the lethal partner of BRCA1 
 enabling targeted cancerous therapy, and the lethal partners are hard to discover. </li>
 </ul>
-
-<H3>BooN installation</H3>
-Go in the directory of BooN and type: 
-<ul>
-<li> <code>pip install .</code>  </li>
-<li> or,  <code> python -m pip install .</code></li>
-</ul>
