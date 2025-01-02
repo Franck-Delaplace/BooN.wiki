@@ -46,6 +46,10 @@ Note that a large number of models may require significant computational time.</
 <li> The solutions describe the mutations required to trigger breast cancer. The validity of these predictions 
 can be verified in literature for single mutations. </li>
 </ul>
+<!-- ![controllability](https://github.com/user-attachments/assets/8d7749ec-d24a-4c76-b721-7e062e15439e)  -->
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8d7749ec-d24a-4c76-b721-7e062e15439e" alt="Controllability" width="500" height="522">
+</p>
 
 <h4>Predicting therapeutic actions</h4>
 <ul>
@@ -58,13 +62,7 @@ Hence, select BRCA1=False (Solution 4) and apply it. Normally, the <b>Controllab
 <li> Again, fix Cyc1 to False and Bax to True. </li>
 <li> Moreover, open the <b>observer</b> sheet and also check BRCA1 for excluding it to the potential targets since the mutation definitively freezes its state. </li>
 <li> Select <b>[Reach]</b> and <b>[Possibility]</b>. The programmed query is thus: <i>'There exists a stable state having <code>Cyc1=False, Bax=True</code>'</i>.
-<!-- HERE THE CONTROL --> 
-
-
 </li>
-
-
-
 <li> Execute this query. Notice that the Possibility is always faster than the necessity. Three solutions are available. Please check their validity in literature.</li>
 <li> Note that among the solutions, the controllability discovers that inhibiting PARP1 is a potential therapeutic target. Actually, PARP1 is the lethal partner of BRCA1 
 enabling targeted cancerous therapy, and the lethal partners are hard to discover. </li>
