@@ -54,10 +54,10 @@ can be verified in literature for single mutations. </li>
 
 <h4>Predicting therapeutic actions</h4>
 <ul>
-<li> Among the solutions describing mutation causing cancer, we do focus on BRCA1 mutation. 
-Hence, select BRCA1=False (Solution 4) and apply it. Normally, the <b>Controllability</b> window closes.  </li>
+<li> Among the solutions describing the mutations causing cancer, we do focus on BRCA1 mutation. 
+Hence, we select BRCA1=False (Solution 4) and apply it. Normally, the <b>Controllability</b> window closes.  </li>
 <li> You can check that the modification is applied by opening the <b>BooN View</b> window, and you can also verify that the stable states have changed.
- <code>Cyc1=False,Bax=True</code> has disappeared.</li>
+ We now have <code>Cyc1=True,Bax=False</code> at stable state.</li>
 <li> Now, we examine the conditions for curing BRCA1-cancer. Open the <b>Controllability</b> window again. </li>
 <li> The therapeutic actions thus must recover the apoptosis.</li>
 <li> Again, fix Cyc1 to False and Bax to True. </li>
