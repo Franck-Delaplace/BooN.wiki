@@ -25,7 +25,7 @@ Please remember that each stable state is presumably associated to a characteris
 <!--  ![stable-states](https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd) -->
 <!-- ![stable-states](https://github.com/user-attachments/assets/66fb2625-8cfe-4e7b-bf51-7287fd721938) -->
 
-<table width=97% border=1 cellpadding=5 cellspacing=10 align="center"> 
+<table width=97% border=1 cellpadding=5 cellspacing=50 align="center"> 
 <tr>
 <td>
 <img src="https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd" alt="Stable states" width="500" height="507">
