@@ -4,8 +4,7 @@
 The analysis is decomposed into two phases: first, we will consider the prediction of mutations causing breast cancer, 
 and then the prediction of therapeutic actions to cure <b>BRCA1</b> cancer.
 
-
-In this section, we will detail the operations to apply with <code>boonify.py</code> to achieve these predictions. 
+This section will detail the operations to apply with <code>boonify.py</code> to achieve these predictions. 
 Following and testing this scenario will contribute to a deeper understanding of the potentiality of BooN for regulatory network analysis and its philosophy.
 
 <code>breast-cancer-study.py</code> is a Jupyter program defining all the steps of this analysis based on the methods of the module <code>boon.py</code> without using the GUI. 
@@ -41,9 +40,9 @@ Following and testing this scenario will contribute to a deeper understanding of
 
 <h4> Predicting mutations causing breast cancer</h4>
 <ul>
-<li> A cancerous situation is characterized here by a particular hallmark of cancer which is the loss of apoptosis, enabling cell immortality. 
+<li> A cancerous situation is characterized here by a particular hallmark of cancer: the loss of apoptosis, enabling cell immortality. 
 Cell division thus becomes the only phenotype identifying the development of metastases.</li>
-<li> The biomarkers are CyC1 and Bax  and their state distinguish the phenotypes. The following profile of both biomarkers at a stable state corresponds to apoptosis:  <code>CycD1=False, Bax=True</code>.
+<li> The biomarkers are CyC1 and Bax and their state distinguishes the phenotypes. The following profile of both biomarkers at a stable state corresponds to apoptosis:  <code>CycD1=False, Bax=True</code>.
 By contrast, when <code>CycD1=True, Bax=False</code> the stable state represents the cell division.
 These two bio-marking exist at stable states in the initial normal cell condition.</li>
 
