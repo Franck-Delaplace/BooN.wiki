@@ -30,10 +30,9 @@ Recall that each stable state is presumably associated to a characteristic pheno
 <ul>
 <li> A cancerous situation corresponds here to a particular hallmark of cancer which is the loss of apoptosis. 
 Cell division thus becomes the only phenotype describing the development of metastases.</li>
-<li> The biomarkers are CyC1 and Bax. The following profile of the both biomarkers  at stable state corresponds to apoptosis:  <code>CycD1=False, Bax=True</code>.
+<li> The biomarkers are CyC1 and Bax. The following profile of both biomarkers at a stable state corresponds to apoptosis:  <code>CycD1=False, Bax=True</code>.
 By contrast, when <code>CycD1=True, Bax=False</code> the stable state represents the cell division.
- 
-Thes two bio-marking exist at stable states for the initial normal cell condition.</li>
+These two bio-marking exist at stable states in the initial normal cell condition.</li>
 
 <li>The onset of cancer is thus linked to the loss of apoptosis,
 which is indicated by the absence of its respective marking at stable state.
