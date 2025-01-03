@@ -30,7 +30,7 @@ Following and testing this scenario will contribute to a deeper understanding of
 <img src="https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd" alt="Stable states" width="500" height="507">
 </td>
 <td >
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td>
 <td>
 <img src="https://github.com/user-attachments/assets/66fb2625-8cfe-4e7b-bf51-7287fd721938" alt="Stable states" width="155" height="507">
