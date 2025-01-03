@@ -9,7 +9,7 @@ In this section, we will detail the operations to apply with <code>boonify.py</c
 Following and testing this scenario will contribute to a deeper understanding of the potentiality of BooN for regulatory network analysis and its philosophy.
 <h4> Start the analysis </h4>
 <ul>
-<li> first open <code>breast-cancer.boon</code> file. The model depicts a regulatory network in normal cell conditions.
+<li> <b> first open <code>breast-cancer.boon</code> file </b>. The model depicts a regulatory network in normal cell conditions.
 
 <!-- ![open-file](https://github.com/user-attachments/assets/aba4a7ff-45ac-43bf-a473-1df0ba2687bc) -->
 <p align="center">
