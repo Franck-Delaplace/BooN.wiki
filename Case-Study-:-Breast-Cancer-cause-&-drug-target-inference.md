@@ -41,9 +41,9 @@ Following and testing this scenario will contribute to a deeper understanding of
 
 <h4> Predicting mutations causing breast cancer</h4>
 <ul>
-<li> A cancerous situation corresponds here to a particular hallmark of cancer: the loss of apoptosis, enabling cell immortality. 
-Cell division thus becomes the only phenotype describing the development of metastases.</li>
-<li> The biomarkers are CyC1 and Bax. The following profile of both biomarkers at a stable state corresponds to apoptosis:  <code>CycD1=False, Bax=True</code>.
+<li> A cancerous situation is characterized here by a particular hallmark of cancer which is the loss of apoptosis, enabling cell immortality. 
+Cell division thus becomes the only phenotype identifying the development of metastases.</li>
+<li> The biomarkers are CyC1 and Bax  and their state distinguish the phenotypes. The following profile of both biomarkers at a stable state corresponds to apoptosis:  <code>CycD1=False, Bax=True</code>.
 By contrast, when <code>CycD1=True, Bax=False</code> the stable state represents the cell division.
 These two bio-marking exist at stable states in the initial normal cell condition.</li>
 
