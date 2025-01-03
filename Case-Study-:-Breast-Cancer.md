@@ -68,8 +68,8 @@ Hence, we select BRCA1=False (Solution 4) and apply it. Normally, the <b>Control
 <li> Note that among the solutions, the controllability discovers that inhibiting PARP1 is a potential therapeutic target. Actually, PARP1 is the lethal partner of BRCA1 
 enabling targeted cancerous therapy, and the lethal partners are hard to discover. </li>
 </ul>
-<!-- ![drugtarget](https://github.com/user-attachments/assets/8cc6830f-1459-4f43-aec7-13a6453860cb) -->
+<!-- ![drugtarget](https://github.com/user-attachments/assets/efed99b8-464c-4901-92a7-2572af67a153) -->
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/8cc6830f-1459-4f43-aec7-13a6453860cb" alt="Drug Target Inference" width="500" height="507">
+<img src="https://github.com/user-attachments/assets/efed99b8-464c-4901-92a7-2572af67a153" alt="Drug Target Inference" width="500" height="507">
 </p>
