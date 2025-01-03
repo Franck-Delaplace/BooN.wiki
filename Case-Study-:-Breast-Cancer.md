@@ -46,9 +46,10 @@ Note that a large number of models may require significant computational time.</
 <li> The solutions describe the mutations required to trigger breast cancer. The validity of these predictions 
 can be verified in literature for single mutations. </li>
 </ul>
-<!-- ![controllability](https://github.com/user-attachments/assets/8d7749ec-d24a-4c76-b721-7e062e15439e)  -->
+
+<!--  ![controllability](https://github.com/user-attachments/assets/714633b3-f8ca-4516-af72-c38625d5a462) -->
 <p align="center">
-<img src="https://github.com/user-attachments/assets/8d7749ec-d24a-4c76-b721-7e062e15439e" alt="Controllability" width="500" height="522">
+<img src="https://github.com/user-attachments/assets/714633b3-f8ca-4516-af72-c38625d5a462" alt="Controllability" width="500" height="507">
 </p>
 
 <h4>Predicting therapeutic actions</h4>
