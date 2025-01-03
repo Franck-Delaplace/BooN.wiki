@@ -21,7 +21,7 @@ Following and testing this scenario will contribute to a deeper understanding of
 </li>
 
 <li> <b> Compute the stable stables. </b>  Two possible stable states are shown which respectively correspond to the apoptosis and the cellular division initiation.
-Recall that each stable state is presumably associated to a characteristic phenotype.
+Please remember that each stable state is presumably associated to a characteristic phenotype.
 <!--  ![stable-states](https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd) -->
 
 <p align="center">
@@ -32,14 +32,14 @@ Recall that each stable state is presumably associated to a characteristic pheno
 
 <h4> Predicting mutations causing breast cancer</h4>
 <ul>
-<li> A cancerous situation corresponds here to a particular hallmark of cancer which is the loss of apoptosis enabling the cell immortality. 
+<li> A cancerous situation corresponds here to a particular hallmark of cancer: the loss of apoptosis, enabling cell immortality. 
 Cell division thus becomes the only phenotype describing the development of metastases.</li>
 <li> The biomarkers are CyC1 and Bax. The following profile of both biomarkers at a stable state corresponds to apoptosis:  <code>CycD1=False, Bax=True</code>.
 By contrast, when <code>CycD1=True, Bax=False</code> the stable state represents the cell division.
 These two bio-marking exist at stable states in the initial normal cell condition.</li>
 
 <li>The onset of cancer is thus linked to the loss of apoptosis,
-which is indicated by the absence of its respective marking at stable state.
+which is indicated by the absence of its respective marking at a stable state.
 <li> To induce the cancerous conditions, open the <b>Controllability</b> window and set Cyc1 to False and Bax to True in the <b>Destiny</b> sheet. </li>
 <li> Then, select <b>[Avoid]</b> and <b>[Necessity]</b>. The programmed query is thus: 
 <i>"No stable state has the following profile for the biomarkers:  <code>Cyc1=False, Bax=True</code>."</i>
@@ -48,7 +48,7 @@ which is indicated by the absence of its respective marking at stable state.
 <li> Execute this query. 3469 Models are produced and 9 solutions are found. 
 Note that a large number of models may require significant computational time.</li>
 <li> The solutions describe the mutations required to trigger breast cancer. The validity of these predictions 
-can be verified in literature for single mutations. </li>
+can be verified in the literature for single mutations. </li>
 </ul>
 
 <!--  ![controllability](https://github.com/user-attachments/assets/714633b3-f8ca-4516-af72-c38625d5a462) -->
