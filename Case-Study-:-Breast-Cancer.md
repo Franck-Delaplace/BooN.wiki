@@ -1,5 +1,4 @@
 <h3> Real case study </h3>
-A real case study on breast cancer is available.
 <code>breast-cancer-study.py</code>  is a python program defining all the steps of the analysis using <code>boon.py</code> library.
  This example aims to identify the causes of breast cancer and to predict the therapeutic targets.
 <code>breast-cancer.boon</code> contains the Boolean network related to breast cancer study that can be used interactively with <code>boonify.py</code>.
