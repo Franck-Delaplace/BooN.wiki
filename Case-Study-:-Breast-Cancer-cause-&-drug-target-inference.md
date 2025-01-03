@@ -20,12 +20,11 @@ Following and testing this scenario will contribute to a deeper understanding of
 </p>
 </li>
 
-<li> <b> Compute the stable stables. </b>  Two possible stable states are shown which respectively correspond to the apoptosis and the cellular division initiation.
-Please remember that each stable state is presumably associated to a characteristic phenotype.
+<li> <b> Compute the stable stables. </b>  Two possible stable states are shown which respectively correspond to the apoptosis and the cellular division initiation. Please remember that each stable state is presumably associated with a characteristic phenotype.
 <!--  ![stable-states](https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd) -->
 <!-- ![stable-states](https://github.com/user-attachments/assets/66fb2625-8cfe-4e7b-bf51-7287fd721938) -->
 
-<table width=97% border=1 cellpadding=5 cellspacing=50 align="center"> 
+<table width=97% border=1 cellpadding=50 cellspacing=50 align="center"> 
 <tr>
 <td>
 <img src="https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd" alt="Stable states" width="500" height="507">
@@ -36,9 +35,6 @@ Please remember that each stable state is presumably associated to a characteris
 </tr>
 </table> 
 
-<p align="center">
-<img src="https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd" alt="Stable states" width="500" height="507">
-</p>
 </li>
 </ul>
 
