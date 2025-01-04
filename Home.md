@@ -27,6 +27,7 @@ computation of a dynamical model for synchronous and asynchronous mode, the comp
 the controllability analysis. For exploring BooN interactively run <code>boonify.py</code></li>
 </ul>
 
+The documentation related to function can be found [here](https://franck-delaplace.github.io/BooN/).
 
 <H3> To cite this work</H3>
 If you wish to cite this work, please use the following citation:<br>
