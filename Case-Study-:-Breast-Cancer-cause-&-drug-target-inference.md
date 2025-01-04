@@ -1,5 +1,5 @@
 <h3> Real case study </h3>
- This study aims to identify breast cancer causes and predict the therapeutic targets using the GUI <code> boonify </code>.
+ This study aims to identify breast cancer causes and predict the therapeutic targets using the GUI <code> boonify.py </code>.
 <code>breast-cancer.boon</code> contains the Boolean network used for breast cancer study.
 The analysis is decomposed into two phases: first, we will consider the prediction of mutations causing breast cancer, 
 and then the prediction of therapeutic actions to cure <b>BRCA1</b> cancer.
