@@ -25,7 +25,7 @@ Se Hope that following and testing this scenario will contribute to a deeper und
 
 <table width=“100%” border=“0”  align="center" cellspacing="0" cellpadding="0"  > 
 <tr>
-<td wid@th=“650px”>
+<td wid@th=“700px”>
 <img src="https://github.com/user-attachments/assets/a77bf07a-46c1-4df4-8a4d-a780d39f86cd" alt="Stable states" width="500" height="507">
 </td>
 <td>
