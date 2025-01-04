@@ -23,11 +23,11 @@ The platform includes:</p>
 as well as more advanced features like fast CNF conversion for large formulas, CNF conversion using Tseitin's method, 
 and prime implicant calculation. These functions are used in the BooN modules. </li>
 <li> The <code>boonify</code> module is the graphical interface manipulating BooN:
-computation of a dynamical model for synchronous and asynchronous mode, the computation ot the stable states, and 
+computation of a dynamical model for synchronous and asynchronous mode, the computation of the stable states, and 
 the controllability analysis. For exploring BooN interactively run <code>boonify.py</code></li>
 </ul>
 
-The documentation related to functions can be found [here](https://franck-delaplace.github.io/BooN/).
+**The function documentation can be found [here](https://franck-delaplace.github.io/BooN/)**.
 
 <H3> To cite this work</H3>
 If you wish to cite this work, please use the following citation:<br>
