@@ -1,8 +1,10 @@
 <h1 style="text-align:center">BooN</h1>
-<p style="text-align:justify">The BooN project provides a complete set of functionalities for Boolean Network (BooN) analysis. 
-It was originally designed to explore the modeling of genetic networks by Boolean networks.
- 
-The project includes:</p>
+<p style="text-align:justify">
+ Boon is a software platform designed for analyzing the dynamics of Boolean networks. It offers a comprehensive suite of methods for network analysis and stands out for its unique controllability feature.
+
+The primary domain of application of this software pertains to the analysis of genetic network models in the context of Boolean networks.
+
+The platform includes:</p>
  <ul>
  <li> the definition of a <b>Boolean network</b> with the possibility to load and save it; </li>
  <li> the computation of the <b>model of dynamics</b> with respect to a <b>mode</b> policy; </li>
