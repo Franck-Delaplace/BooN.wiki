@@ -4,7 +4,7 @@
 The analysis is decomposed into two phases: first, we will consider the prediction of mutations causing breast cancer, 
 and then the prediction of therapeutic actions to cure <b>BRCA1</b> cancer.
 
-Following and testing this scenario will contribute to a deeper understanding of the potentiality of BooN for regulatory network analysis and its philosophy.
+Se Hope that following and testing this scenario will contribute to a deeper understanding of the potentiality of BooN for regulatory network analysis and its philosophy.
 
 <code>breast-cancer-study.ipynb</code> is a Jupyter program defining all the steps of this analysis based on the methods of the module <code>boon.py</code> without using the GUI. 
 
